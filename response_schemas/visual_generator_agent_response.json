@@ -1,0 +1,26 @@
+{
+  "agent_name": "Visual Generator Agent",
+  "agent_id": "698df7e2fb2fd8fb601ab519",
+  "description": "Creates a relevant, complementary image that enhances the post's message and increases engagement potential",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "output": "string",
+    "status": "string",
+    "metadata": {}
+  },
+  "example_response": {
+    "output": "sample string",
+    "status": "sample string",
+    "metadata": {}
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

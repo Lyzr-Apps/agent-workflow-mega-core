@@ -1,0 +1,28 @@
+{
+  "agent_name": "Post Forge Coordinator",
+  "agent_id": "698df803d91809445d810b6c",
+  "description": "Orchestrates the sequential execution of all sub-agents, passes outputs between stages, and aggregates the final LinkedIn post draft with visual and quality evaluation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "final_post": "string",
+    "quality_score": "number",
+    "evaluation_feedback": "string",
+    "research_summary": "string"
+  },
+  "example_response": {
+    "final_post": "sample string",
+    "quality_score": 0,
+    "evaluation_feedback": "sample string",
+    "research_summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

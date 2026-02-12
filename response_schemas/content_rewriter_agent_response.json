@@ -1,0 +1,18 @@
+{
+  "agent_name": "Content Rewriter Agent",
+  "agent_id": "698df7aea7eb0a142757a29f",
+  "description": "Transforms research findings into clear, engaging LinkedIn post content with professional tone focusing on insights and industry trends",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "output": "string",
+    "status": "string",
+    "metadata": {}
+  },
+  "example_response": {
+    "output": "sample string",
+    "status": "sample string",
+    "metadata": {}
+  }
+}

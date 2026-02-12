@@ -1,0 +1,18 @@
+{
+  "agent_name": "Research Agent",
+  "agent_id": "698df7a2f6c5f9fbd0bf04c8",
+  "description": "Conducts deep research on the topic or analyzes provided LinkedIn URL, gathering insights from industry publications, academic sources, thought leader posts, and company reports",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "output": "string",
+    "status": "string",
+    "metadata": {}
+  },
+  "example_response": {
+    "output": "sample string",
+    "status": "sample string",
+    "metadata": {}
+  }
+}

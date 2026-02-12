@@ -1,0 +1,26 @@
+{
+  "agent_name": "Bias & Fact Checker Agent",
+  "agent_id": "698df7c743d49bda6d7c02fe",
+  "description": "Reviews content objectively to identify and remove bias, ensures factual correctness, and flags any unsubstantiated claims",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "output": "string",
+    "status": "string",
+    "metadata": {}
+  },
+  "example_response": {
+    "output": "sample string",
+    "status": "sample string",
+    "metadata": {}
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agent_name": "Humanizer Agent",
+  "agent_id": "698df7d443d49bda6d7c02ff",
+  "description": "Refines text to sound natural and authentic, adding conversational elements, appropriate hooks, and LinkedIn-native formatting",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "output": "string",
+    "status": "string",
+    "metadata": {}
+  },
+  "example_response": {
+    "output": "sample string",
+    "status": "sample string",
+    "metadata": {}
+  }
+}

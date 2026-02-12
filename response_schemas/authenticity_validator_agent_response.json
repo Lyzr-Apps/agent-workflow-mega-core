@@ -1,0 +1,18 @@
+{
+  "agent_name": "Authenticity Validator Agent",
+  "agent_id": "698df7bba96cf8dd37d6a7cf",
+  "description": "Cross-checks content against reputable sources and similar LinkedIn posts to verify accuracy and authenticity of claims",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "output": "string",
+    "status": "string",
+    "metadata": {}
+  },
+  "example_response": {
+    "output": "sample string",
+    "status": "sample string",
+    "metadata": {}
+  }
+}

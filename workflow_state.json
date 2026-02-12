@@ -1,0 +1,93 @@
+{
+  "workflow_name": "LinkedIn Post Forge",
+  "architecture": "manager-subagent",
+  "created_at": "2026-02-12",
+  "agents": {
+    "manager": {
+      "agent_id": "698df803d91809445d810b6c",
+      "name": "Post Forge Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    "sub_agents": [
+      {
+        "agent_id": "698df7a2f6c5f9fbd0bf04c8",
+        "name": "Research Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-reasoning-pro",
+        "sequence": 1
+      },
+      {
+        "agent_id": "698df7aea7eb0a142757a29f",
+        "name": "Content Rewriter Agent",
+        "type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "sequence": 2
+      },
+      {
+        "agent_id": "698df7bba96cf8dd37d6a7cf",
+        "name": "Authenticity Validator Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-reasoning-pro",
+        "sequence": 3
+      },
+      {
+        "agent_id": "698df7c743d49bda6d7c02fe",
+        "name": "Bias & Fact Checker Agent",
+        "type": "sub_agent",
+        "provider": "Anthropic",
+        "model": "claude-sonnet-4-5",
+        "sequence": 4
+      },
+      {
+        "agent_id": "698df7d443d49bda6d7c02ff",
+        "name": "Humanizer Agent",
+        "type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "sequence": 5
+      },
+      {
+        "agent_id": "698df7e2fb2fd8fb601ab519",
+        "name": "Visual Generator Agent",
+        "type": "sub_agent",
+        "provider": "Google",
+        "model": "gemini-2.5-flash",
+        "capabilities": ["image_output"],
+        "image_output_config": {
+          "model": "gemini/gemini-2.5-flash-preview-05-20",
+          "credential_id": "lyzr_google"
+        },
+        "sequence": 6
+      },
+      {
+        "agent_id": "698df7f043d49bda6d7c0300",
+        "name": "Judge Agent",
+        "type": "sub_agent",
+        "provider": "Anthropic",
+        "model": "claude-sonnet-4-5",
+        "sequence": 7
+      }
+    ]
+  },
+  "workflow_file": "workflow.json",
+  "response_schemas": {
+    "research_agent": "response_schemas/research_agent_response.json",
+    "content_rewriter_agent": "response_schemas/content_rewriter_agent_response.json",
+    "authenticity_validator_agent": "response_schemas/authenticity_validator_agent_response.json",
+    "bias_fact_checker_agent": "response_schemas/bias_fact_checker_agent_response.json",
+    "humanizer_agent": "response_schemas/humanizer_agent_response.json",
+    "visual_generator_agent": "response_schemas/visual_generator_agent_response.json",
+    "judge_agent": "response_schemas/judge_agent_response.json",
+    "post_forge_coordinator": "response_schemas/post_forge_coordinator_response.json"
+  },
+  "special_notes": {
+    "image_output": "Visual Generator Agent returns images via module_outputs.artifact_files",
+    "manager_pattern": "Manager orchestrates 7 sub-agents sequentially",
+    "managed_agents_count": 7
+  }
+}

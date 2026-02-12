@@ -1,0 +1,28 @@
+{
+  "agent_name": "Judge Agent",
+  "agent_id": "698df7f043d49bda6d7c0300",
+  "description": "Evaluates the final output for coherence, completeness, engagement potential, and overall quality, providing a score and recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "score": "number",
+    "feedback": "string",
+    "strengths": [
+      "string"
+    ],
+    "improvements": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "score": 0,
+    "feedback": "sample string",
+    "strengths": [
+      "sample string"
+    ],
+    "improvements": [
+      "sample string"
+    ]
+  }
+}
